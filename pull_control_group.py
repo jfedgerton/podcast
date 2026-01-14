@@ -149,11 +149,41 @@ if __name__ == "__main__":
     )
 
     howie_carr_radio = get_rss_episodes(
-        rss_url="PUT_HOWIE_CARR_RSS_URL_HERE",
+        rss_url="https://feeds.simplecast.com/M4QPq2Af",
         pid=900102
     )
 
     save_podcast_json(
         howie_carr_radio,
         slug="howie_carr_radio"
+    )
+
+    michael_knowles_show = get_rss_episodes(
+        rss_url="https://feeds.megaphone.fm/BVDWV5810064903",
+        pid=900103
+    )
+
+    save_podcast_json(
+        michael_knowles_show,
+        slug="michael_knowles_show"
+    )
+
+    ben_ferguson_podcast = get_rss_episodes(
+        rss_url="https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/723a5526-8c62-4255-8c8b-ae2c007cfcc1/f2551c6e-95ed-4d33-9cfb-ae2c007cfcf9/podcast.rss",
+        pid=900104
+    )
+
+    save_podcast_json(
+        ben_ferguson_podcast,
+        slug="ben_ferguson_podcast"
+    )
+
+    jesse_kelly_show = get_rss_episodes(
+        rss_url="https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/723a5526-8c62-4255-8c8b-ae2c007cfcc1/f2551c6e-95ed-4d33-9cfb-ae2c007cfcf9/podcast.rss",
+        pid=900105
+    )
+
+    save_podcast_json(
+        jesse_kelly_show,
+        slug="jesse_kelly_show"
     )
