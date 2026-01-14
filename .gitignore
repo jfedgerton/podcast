@@ -1,0 +1,17 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.idea
+__pycache__
+.DS_Store
+midterm/
+textbook/
+*.aux
+*.out
+*.log
+*.asfgz
+*.synctex.gz
+*.zip
+*.txt
+.venv/
